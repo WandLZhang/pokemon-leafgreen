@@ -1,0 +1,12 @@
+# Local ROMs, saves, and emulator states stay out of this public repo
+*.gba
+*.sav
+*.sgm
+*.ss*
+*.state*
+*.bak
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+tmp/
