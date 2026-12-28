@@ -1,13 +1,13 @@
 # Pokemon LeafGreen run
 
-Pokemon LeafGreen on GBA. Starter: Bulbasaur (Elijah).
+Pokemon LeafGreen on GBA. Starter: Bulbasaur.
 
 Game data: [reference.md](reference.md). Repo rules and audit workflow: [CLAUDE.md](CLAUDE.md).
 
 ## Progress
 
 - **Badges:** None
-- **Position:** Viridian City, Elijah lv7
+- **Position:** Viridian City, Bulbasaur lv7
 - **Next gym:** Brock, Pewter City, Rock
 
 ## Route ahead
@@ -19,10 +19,10 @@ Game data: [reference.md](reference.md). Repo rules and audit workflow: [CLAUDE.
    - An optional rival fight waits at the western gate after you get the Pokedex. It stays open until you trigger the Cerulean City rival fight on Nugget Bridge. He sends **Pidgey 9** (Tackle, Sand-Attack) and **Charmander 9** (Scratch, Growl; no Ember in this fight). Leech Seed plus Tackle clears both.
 4. **Route 2 → Viridian Forest.**
    - If you want an early Electric type for Misty, catch wild **Pikachu** (5%, lv3-5) in Viridian Forest.
-   - Five Bug Catchers carry Weedle, Caterpie, Metapod, and Kakuna (lv6-9). Elijah is Grass/Poison, so Weedle's Poison Sting can't poison him. Other teammates can still take poison.
+   - Five Bug Catchers carry Weedle, Caterpie, Metapod, and Kakuna (lv6-9). Bulbasaur is Grass/Poison, so Weedle's Poison Sting can't poison it. Other teammates can still take poison.
    - Viridian Forest floor items: Poke Ball, Antidote, and two Potions (plus a hidden Potion and a hidden Antidote).
-   - Train Elijah to **lv10** for **Vine Whip** before entering Pewter Gym.
-5. **Pewter City → Gym 1 (Brock).** Heal at the Pokemon Center, then sweep Camper Liam and Brock with Elijah's Vine Whip. After the gym, walk east toward Route 3 to get the **Running Shoes** from Oak's Aide.
+   - Train Bulbasaur to **lv10** for **Vine Whip** before entering Pewter Gym.
+5. **Pewter City → Gym 1 (Brock).** Heal at the Pokemon Center, then sweep Camper Liam and Brock with Bulbasaur's Vine Whip. After the gym, walk east toward Route 3 to get the **Running Shoes** from Oak's Aide.
 
 ### Locked, come back later
 
@@ -36,7 +36,7 @@ Game data: [reference.md](reference.md). Repo rules and audit workflow: [CLAUDE.
 
 | Slot | Name | Species | Lv | Moves | Holding |
 |---|---|---|---|---|---|
-| 1 | Elijah | Bulbasaur | 7 | Tackle, Growl, Leech Seed | — |
+| 1 | Bulbasaur | Bulbasaur | 7 | Tackle, Growl, Leech Seed | — |
 
 Boxed: none recorded yet.
 
@@ -51,7 +51,7 @@ Brock carries no potions. In LeafGreen, Onix knows **Rock Tomb** instead of Bide
 
 Reward: Boulder Badge (unlocks Flash in the field), TM39 Rock Tomb, $1,400.
 
-**Elijah sweeps solo.** Train Elijah to lv10 for Vine Whip. Both Geodude and Onix take 4x special Grass damage against low Special Defense. Keep Flying types out against Onix's Rock Tomb.
+**Bulbasaur sweeps solo.** Train Bulbasaur to lv10 for Vine Whip. Both Geodude and Onix take 4x special Grass damage against low Special Defense. Keep Flying types out against Onix's Rock Tomb.
 
 Gym trainer: Camper Liam (Geodude 10, Sandshrew 11). Vine Whip beats Geodude in one hit and Sandshrew in two.
 
@@ -61,22 +61,22 @@ None confirmed in bag yet. Record key items and TMs as you collect them (startin
 
 ## Training
 
-- **Elijah → Vine Whip at 10.** Priority before Brock.
-- **Elijah → Sleep Powder at 15, Ivysaur at 16, Razor Leaf at 22.** Bulbasaur's lv20 Razor Leaf shifts to lv22 once it evolves into Ivysaur.
-- **Keep Cut off Elijah if possible.** Give Cut to Paras (Mt. Moon), Nidoran (Route 3), or Diglett (Diglett's Cave). Elijah then keeps Grass moves, Sleep Powder, and Leech Seed.
+- **Bulbasaur → Vine Whip at 10.** Priority before Brock.
+- **Bulbasaur → Sleep Powder at 15, Ivysaur at 16, Razor Leaf at 22.** Bulbasaur's lv20 Razor Leaf shifts to lv22 once it evolves into Ivysaur.
+- **Keep Cut off Bulbasaur if possible.** Give Cut to Paras (Mt. Moon), Nidoran (Route 3), or Diglett (Diglett's Cave). Bulbasaur then keeps Grass moves, Sleep Powder, and Leech Seed.
 
 ## Gym answers
 
 | Gym | Type | Answer |
 |---|---|---|
-| 1 Brock | Rock | Elijah (Vine Whip) |
-| 2 Misty | Water | Elijah (Ivysaur); Pikachu backup |
-| 3 Lt. Surge | Electric | Diglett or Dugtrio (Diglett's Cave), or Nidoqueen/Nidoking; Elijah resists Electric |
+| 1 Brock | Rock | Bulbasaur (Vine Whip) |
+| 2 Misty | Water | Ivysaur; Pikachu backup |
+| 3 Lt. Surge | Electric | Diglett or Dugtrio (Diglett's Cave), or Nidoqueen/Nidoking; Ivysaur resists Electric |
 | 4 Erika | Grass | Fearow, Vulpix/Ninetales (LeafGreen exclusive), or Kadabra |
 | 5 Koga | Poison | Kadabra or Slowbro/Starmie (LeafGreen exclusives). Avoid Ground leads: both Koffing and Weezing have Levitate |
 | 6 Sabrina | Psychic | Snorlax (Body Slam, Shadow Ball) or physical Fearow/Gyarados |
 | 7 Blaine | Fire | Starmie, Slowbro, Lapras, or Gyarados (Surf) |
-| 8 Giovanni | Ground | Elijah (Venusaur) and a Surf user |
+| 8 Giovanni | Ground | Venusaur and a Surf user |
 
 ## Decisions made
 
