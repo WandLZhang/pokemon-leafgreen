@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DOC_FILES = ("README.md", "reference.md")
+DOC_FILES = ("README.md", "reference.md", "rng-debugging.md")
 
 SECRET_RE = re.compile(
     r"(?:AIza[0-9A-Za-z_-]{10,}|gh[po]_[0-9A-Za-z]{10,}|hf_[0-9A-Za-z]{10,}"

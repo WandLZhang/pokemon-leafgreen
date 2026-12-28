@@ -2,7 +2,7 @@
 
 Pokemon LeafGreen on GBA. Starter: Bulbasaur.
 
-Game data: [reference.md](reference.md). Repo rules and audit workflow: [CLAUDE.md](CLAUDE.md).
+Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debugging.md](rng-debugging.md). Repo rules and audit workflow: [CLAUDE.md](CLAUDE.md).
 
 ## Progress
 

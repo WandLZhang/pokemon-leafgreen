@@ -6,6 +6,7 @@ This public repo tracks a Generation III **Pokemon LeafGreen** playthrough on GB
 
 - **`README.md`** holds live run state only: badges, current location, next steps, active party, upcoming gym, items on hand, training notes, gym roadmap, and decisions made.
 - **`reference.md`** holds verified Gen 3 LeafGreen lookups only: mechanics, upcoming gym leader data, move data, learnsets, HM compatibility, LeafGreen wild encounter tables, item gates, and sources.
+- **`rng-debugging.md`** holds the verified LeafGreen v1.1 save-state LCG inspection and targeted miss-window workflow.
 - **Prune beaten content in place.** Delete beaten gyms, finished routes, and spent advice instead of keeping a history log. Rewrite wrong lines in place rather than stacking corrections underneath.
 - **No recommendation engine code.** Run throwaway queries against `pret/pokefirered` when answering a question; never commit a battle or team-advice engine.
 
