@@ -29,18 +29,18 @@ This file covers Gen 3 FireRed and LeafGreen data only. Notes mark differences f
 
 Delete beaten gyms from this file. Badge unlocks live in the rules list above.
 
-### Gym 1, Brock, Pewter City
+### Gym 2, Misty, Cerulean City
 
-In Red and Blue, Brock's Onix knows Bide and no Rock moves. In LeafGreen, Onix knows **Rock Tomb**.
+Misty carries 1 Super Potion. Water Pulse replaces BubbleBeam from Red and Blue and adds a 20% confusion chance.
 
 | Pokemon | Lv | Moves |
 |---|---|---|
-| Geodude | 12 | Tackle, Defense Curl |
-| Onix | 14 | Tackle, Bind, Rock Tomb |
+| Staryu | 18 | Tackle, Harden, Recover, Water Pulse |
+| Starmie | 21 | Swift, Recover, Rapid Spin, Water Pulse |
 
-No potions. Reward: Boulder Badge, TM39 Rock Tomb, $1,400.
+Reward: Cascade Badge (Cut in field, traded obedience lv30), TM03 Water Pulse, $2,100.
 
-Gym trainer Camper Liam: Geodude 10 (Tackle, Defense Curl) and Sandshrew 11 (Scratch, Defense Curl, Sand-Attack).
+Gym trainers: Swimmer Luis (Horsea 16, Shellder 16) and Picnicker Diana (Goldeen 19).
 
 ## Move data
 
@@ -62,6 +62,13 @@ Gym trainer Camper Liam: Geodude 10 (Tackle, Defense Curl) and Sandshrew 11 (Scr
 | ThunderShock | Electric | Special | 40 | 100 | 30 | 10% paralysis chance |
 | Thunder Wave | Electric | Status | — | 100 | 20 | Paralyzes target; fails on Ground types |
 | Cut | Normal | Physical | 50 | 95 | 30 | HM01; requires Move Deleter in Fuchsia to remove |
+| Water Pulse | Water | Special | 60 | 100 | 20 | 20% confusion chance; TM03 from Misty |
+| Swift | Normal | Physical | 60 | never misses | 20 | Ignores accuracy and evasion stages |
+| Rapid Spin | Normal | Physical | 20 | 100 | 40 | Clears Leech Seed, Spikes, and binding moves |
+| Recover | Normal | Status | — | — | 20 | Restores 50% max HP |
+| Bullet Seed | Grass | Special | 10 x 2-5 | 100 | 30 | TM09 in Mt. Moon 1F; averages 30 power in Gen 3 |
+| Thief | Dark | Special | 40 | 100 | 10 | Special in Gen 3; TM46 in Mt. Moon B2F; user must hold nothing |
+| Dig | Ground | Physical | 60 | 100 | 10 | 2-turn attack; escapes caves; TM28 from Cerulean Rocket Grunt |
 
 ## Learnsets
 
@@ -138,6 +145,9 @@ Rates below come from the `_LeafGreen` encounter tables in `pret/pokefirered`.
 | Mt. Moon 1F | Zubat 7-10 (69%), Geodude 7-9 (25%), Paras 8 (5%), Clefairy 8 (1%) | One visible Moon Stone on 1F |
 | Mt. Moon B1F | **Paras 5-10 (100%)** | Best spot for Tiny/Big Mushrooms and a Cut/Flash carrier |
 | Mt. Moon B2F | Zubat 8-11 (49%), Geodude 9-10 (30%), Paras 10-12 (15%), **Clefairy 10-12 (6%)** | One hidden Moon Stone and fossils here (wild Clefairy hold Moon Stones at 5%) |
+| Route 4 (east) | Spearow 8-12 (35%), Rattata 8-12 (35%), **Sandshrew 6-12 (25%)**, Mankey 10-12 (5%) | Sandshrew is LeafGreen-exclusive (FireRed has Ekans) |
+| Route 24 | **Bellsprout 12-14 (25%)**, Weedle 7 (20%), Caterpie 7 (20%), Pidgey 11-13 (15%), **Abra 8-12 (15%)**, Metapod 8 (4%), Kakuna 8 (1%) | Bellsprout is LeafGreen-exclusive (FireRed has Oddish) |
+| Route 25 | **Bellsprout 12-14 (25%)**, Weedle 8 (20%), Caterpie 8 (20%), Pidgey 11-13 (15%), **Abra 9-13 (15%)**, Metapod 9 (4%), Kakuna 9 (1%) | Bill's Sea Cottage at the east end (S.S. Ticket) |
 
 ## Item chain
 
@@ -166,4 +176,4 @@ Primary ROM decompilation (`pret/pokefirered`, `master` branch):
 - Battle RNG and move scripts: [random.c](https://github.com/pret/pokefirered/blob/master/src/random.c), [random.h](https://github.com/pret/pokefirered/blob/master/include/random.h), [battle_scripts_1.s](https://github.com/pret/pokefirered/blob/master/data/battle_scripts_1.s)
 - Wild encounters (LeafGreen vs FireRed): [wild_encounters.json](https://github.com/pret/pokefirered/blob/master/src/data/wild_encounters.json)
 - Badge HM unlocks, obedience, Vs. Seeker, and National Dex evolution lock: [party_menu.c](https://github.com/pret/pokefirered/blob/master/src/party_menu.c), [party_menu.h](https://github.com/pret/pokefirered/blob/master/include/constants/party_menu.h), [battle_util.c](https://github.com/pret/pokefirered/blob/master/src/battle_util.c), [vs_seeker.c](https://github.com/pret/pokefirered/blob/master/src/vs_seeker.c), [item_use.c](https://github.com/pret/pokefirered/blob/master/src/item_use.c), [pokemon.c](https://github.com/pret/pokefirered/blob/master/src/pokemon.c)
-- Map scripts and item gates: [Route1/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route1/scripts.inc), [ViridianCity/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/ViridianCity/scripts.inc), [ViridianCity_Mart/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/ViridianCity_Mart/scripts.inc), [PalletTown_ProfessorOaksLab/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/PalletTown_ProfessorOaksLab/scripts.inc), [PalletTown_RivalsHouse/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/PalletTown_RivalsHouse/scripts.inc), [Route22/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route22/scripts.inc), [ViridianForest/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/ViridianForest/map.json), [PewterCity_Gym/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/PewterCity_Gym/scripts.inc), [PewterCity/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/PewterCity/scripts.inc), [MtMoon_1F/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/MtMoon_1F/map.json), [MtMoon_B2F/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/MtMoon_B2F/map.json), [CeruleanCity/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/CeruleanCity/scripts.inc), [Route2_EastBuilding/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route2_EastBuilding/scripts.inc), [Route15_WestEntrance_2F/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route15_WestEntrance_2F/scripts.inc), [Route16/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/Route16/map.json), [FuchsiaCity/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/FuchsiaCity/map.json), [FuchsiaCity_House3/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/FuchsiaCity_House3/scripts.inc), [TwoIsland_House/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/TwoIsland_House/scripts.inc)
+- Map scripts and item gates: [Route1/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route1/scripts.inc), [ViridianCity/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/ViridianCity/scripts.inc), [ViridianCity_Mart/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/ViridianCity_Mart/scripts.inc), [PalletTown_ProfessorOaksLab/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/PalletTown_ProfessorOaksLab/scripts.inc), [PalletTown_RivalsHouse/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/PalletTown_RivalsHouse/scripts.inc), [Route22/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route22/scripts.inc), [ViridianForest/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/ViridianForest/map.json), [PewterCity_Gym/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/PewterCity_Gym/scripts.inc), [PewterCity/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/PewterCity/scripts.inc), [Route3/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/Route3/map.json), [Route4/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/Route4/map.json), [Route4_PokemonCenter_1F/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route4_PokemonCenter_1F/scripts.inc), [MtMoon_1F/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/MtMoon_1F/map.json), [MtMoon_B1F/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/MtMoon_B1F/map.json), [MtMoon_B2F/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/MtMoon_B2F/map.json), [CeruleanCity/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/CeruleanCity/scripts.inc), [CeruleanCity_Gym/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/CeruleanCity_Gym/scripts.inc), [Route24/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route24/scripts.inc), [Route25_SeaCottage/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route25_SeaCottage/scripts.inc), [Route2_EastBuilding/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route2_EastBuilding/scripts.inc), [Route15_WestEntrance_2F/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/Route15_WestEntrance_2F/scripts.inc), [Route16/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/Route16/map.json), [FuchsiaCity/map.json](https://github.com/pret/pokefirered/blob/master/data/maps/FuchsiaCity/map.json), [FuchsiaCity_House3/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/FuchsiaCity_House3/scripts.inc), [TwoIsland_House/scripts.inc](https://github.com/pret/pokefirered/blob/master/data/maps/TwoIsland_House/scripts.inc)

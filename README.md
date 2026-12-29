@@ -6,23 +6,25 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 
 ## Progress
 
-- **Badges:** None
-- **Position:** Viridian City, Bulbasaur lv7
-- **Next gym:** Brock, Pewter City, Rock
+- **Badges:** Boulder
+- **Position:** Pewter City east exit (Running Shoes obtained), heading into Route 3
+- **Next gym:** Misty, Cerulean City, Water
 
 ## Route ahead
 
-1. **Viridian City Mart → Pallet Town → Oak's Lab.** If you haven't picked up **Oak's Parcel**, walk into the Viridian Poke Mart to get it. Deliver it to Oak's Lab in Pallet Town for the **Pokedex** and **5 Poke Balls**. Stop next door at your rival's house and talk to Daisy for the **Town Map**. If you missed the free **Potion** on Route 1, talk to the Poke Mart clerk there.
-2. **Back to Viridian City.** The old man moves off the north road and gives you the **Teachy TV**. The Poke Mart opens with Poke Balls, Potions, Antidotes, and Paralyze Heals. Buy extra Poke Balls and 2-3 Antidotes before Viridian Forest.
-3. **Optional Route 22 (west of Viridian City).**
-   - Catch **Mankey** (45%, lv2-5) for early Fighting coverage (Low Kick 6, Karate Chop 11). Catch **Spearow** (10%, lv3-5) for a fast Fly carrier later. Nidoran doesn't spawn on Route 22 in LeafGreen.
-   - An optional rival fight waits at the western gate after you get the Pokedex. It stays open until you trigger the Cerulean City rival fight on Nugget Bridge. He sends **Pidgey 9** (Tackle, Sand-Attack) and **Charmander 9** (Scratch, Growl; no Ember in this fight). Leech Seed plus Tackle clears both.
-4. **Route 2 → Viridian Forest.**
-   - If you want an early Electric type for Misty, catch wild **Pikachu** (5%, lv3-5) in Viridian Forest.
-   - Five Bug Catchers carry Weedle, Caterpie, Metapod, and Kakuna (lv6-9). Bulbasaur is Grass/Poison, so Weedle's Poison Sting can't poison it. Other teammates can still take poison.
-   - Viridian Forest floor items: Poke Ball, Antidote, and two Potions (plus a hidden Potion and a hidden Antidote).
-   - Train Bulbasaur to **lv10** for **Vine Whip** before entering Pewter Gym.
-5. **Pewter City → Gym 1 (Brock).** Heal at the Pokemon Center, then sweep Camper Liam and Brock with Bulbasaur's Vine Whip. After the gym, walk east toward Route 3 to get the **Running Shoes** from Oak's Aide.
+1. **Route 3** (hold **B** to run). Eight trainers (lv9-14). If you want a Nidoking or Nidoqueen line, catch **Nidoran female** (14%, lv6-7) here (Nidoran male is 1% in LeafGreen).
+2. **Route 4 Pokemon Center (west of Mt. Moon).** Heal before entering the cave. The salesman inside sells a lv5 **Magikarp** for $500 (evolves into Gyarados at 20).
+3. **Mt. Moon (1F → B1F → B2F).**
+   - Catch **Paras** on B1F (100% encounter rate) for a **Cut + Flash** carrier so Bulbasaur keeps its battle moves.
+   - Grab **Moon Stone** (1F visible, plus one hidden on B2F), **TM09 Bullet Seed** (1F), **Rare Candy** (1F), **Escape Rope** (1F), **TM46 Thief** (B2F), **Star Piece** (B2F), and hidden Tiny/Big Mushrooms on B1F.
+   - Beat the Team Rocket Grunts (lv11-13) and **Super Nerd Miguel** (Grimer 12, Voltorb 12, Koffing 12) at the back of B2F, then pick **Dome Fossil** (Kabuto) or **Helix Fossil** (Omanyte).
+4. **Route 4 east → Cerulean City** (one-way ledges back west).
+   - **Mega Punch** and **Mega Kick** one-time move tutors stand outside the Mt. Moon exit. **TM05 Roar** and LeafGreen-exclusive **Sandshrew** (25%, lv6-12) sit in the grass to the east.
+5. **Cerulean City → Route 24 (Nugget Bridge) → Route 25 (Bill) → Gym 2 (Misty).**
+   - Heal first, then clear **Route 24 and Route 25** before Misty for EXP and the **S.S. Ticket** from Bill.
+   - **Rival fight** on the Nugget Bridge approach (also closes the optional early Route 22 rival fight): **Pidgeotto 17** (Tackle, Sand-Attack, Gust, Quick Attack), **Abra 16** (Teleport only), **Rattata 15** (Tackle, Tail Whip, Quick Attack), and **Charmander 18** (Metal Claw, Ember, Growl, Scratch).
+   - Catch **Abra** (15%, Route 24/25) with Sleep Powder or a turn-1 Poke Ball before it uses Teleport. It evolves into Kadabra at 16 and learns Confusion immediately.
+   - Beat **Misty**, then defeat the **Team Rocket Grunt** (Machop 17, Drowzee 17) behind the burglarized house for **TM28 Dig** to open the way south toward Vermilion.
 
 ### Locked, come back later
 
@@ -30,47 +32,53 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 |---|---|---|
 | Viridian City bush Potion and Dream Eater tutor | Cut in the field | Gym 2, Cascade Badge + HM01 from S.S. Anne |
 | Pewter Museum back room (Old Amber) | Cut in the field | Gym 2, Cascade Badge + HM01 |
+| Cerulean Bike Shop | Bike Voucher | Pokemon Fan Club Chairman in Vermilion City |
 | Cross-gen evolutions (Crobat, Blissey, Steelix) | National Pokedex | Hall of Fame + 60 Kanto species owned + One Island visit |
 
 ## Party
 
+Send current party levels and moves to update this table.
+
 | Slot | Name | Species | Lv | Moves | Holding |
 |---|---|---|---|---|---|
-| 1 | Bulbasaur | Bulbasaur | 7 | Tackle, Growl, Leech Seed | — |
+| 1 | Bulbasaur | Bulbasaur | confirm | Tackle, Growl, Leech Seed, Vine Whip | — |
+| 2 | Spearow | Spearow | confirm | Peck, Growl (confirm) | — |
 
 Boxed: none recorded yet.
 
-## Gym 1: Brock, Pewter City
+## Gym 2: Misty, Cerulean City
 
-Brock carries no potions. In LeafGreen, Onix knows **Rock Tomb** instead of Bide from Red and Blue.
+Misty carries **1 Super Potion**. Starmie has 115 Speed and 100 Special Attack, and Water Pulse has a 20% confusion chance.
 
-| Pokemon | Lv | Moves | Vine Whip |
+| Pokemon | Lv | Moves | Grass |
 |---|---|---|---|
-| Geodude (Rock/Ground) | 12 | Tackle, Defense Curl | **4x** |
-| Onix (Rock/Ground) | 14 | Tackle, Bind, Rock Tomb | **4x** |
+| Staryu (Water) | 18 | Tackle, Harden, Recover, Water Pulse | **2x** |
+| Starmie (Water/Psychic) | 21 | Swift, Recover, Rapid Spin, Water Pulse | **2x** |
 
-Reward: Boulder Badge (unlocks Flash in the field), TM39 Rock Tomb, $1,400.
+Reward: Cascade Badge (unlocks Cut in the field; traded Pokemon obey up to lv30), TM03 Water Pulse, $2,100.
 
-**Bulbasaur sweeps solo.** Train Bulbasaur to lv10 for Vine Whip. Both Geodude and Onix take 4x special Grass damage against low Special Defense. Keep Flying types out against Onix's Rock Tomb.
+**Ivysaur leads.** Evolve Bulbasaur at lv16 and bring it to **lv20-22** (Razor Leaf at lv22). Ivysaur resists Water Pulse, and Sleep Powder (lv15) stops Starmie from spamming Recover. Keep Pikachu (if caught) as backup.
 
-Gym trainer: Camper Liam (Geodude 10, Sandshrew 11). Vine Whip beats Geodude in one hit and Sandshrew in two.
+Gym trainers: Swimmer Luis (Horsea 16, Shellder 16) and Picnicker Diana (Goldeen 19).
 
 ## Items on hand
 
-None confirmed in bag yet. Record key items and TMs as you collect them (starting with Oak's Parcel from Viridian Mart, then the 5 Poke Balls and Town Map in Pallet Town).
+| Item | Goes to |
+|---|---|
+| Running Shoes | Active (hold B to run) |
+| TM39 Rock Tomb | Hold (good Rock coverage on Mankey, Nidorino/Nidorina, or Sandshrew) |
 
 ## Training
 
-- **Bulbasaur → Vine Whip at 10.** Priority before Brock.
-- **Bulbasaur → Sleep Powder at 15, Ivysaur at 16, Razor Leaf at 22.** Bulbasaur's lv20 Razor Leaf shifts to lv22 once it evolves into Ivysaur.
-- **Keep Cut off Bulbasaur if possible.** Give Cut to Paras (Mt. Moon), Nidoran (Route 3), or Diglett (Diglett's Cave). Bulbasaur then keeps Grass moves, Sleep Powder, and Leech Seed.
+- **Bulbasaur → Sleep Powder at 15, Ivysaur at 16, Razor Leaf at 22.** Priority for Misty.
+- **Spearow → Fearow at 20.** Fast Fly carrier later (90 Attack, 100 Speed).
+- **Keep Cut off Bulbasaur.** Catch Paras in Mt. Moon B1F (100% rate) to carry Cut and Flash.
 
 ## Gym answers
 
 | Gym | Type | Answer |
 |---|---|---|
-| 1 Brock | Rock | Bulbasaur (Vine Whip) |
-| 2 Misty | Water | Ivysaur; Pikachu backup |
+| 2 Misty | Water | Ivysaur (Sleep Powder, Vine Whip / Razor Leaf); Pikachu backup |
 | 3 Lt. Surge | Electric | Diglett or Dugtrio (Diglett's Cave), or Nidoqueen/Nidoking; Ivysaur resists Electric |
 | 4 Erika | Grass | Fearow, Vulpix/Ninetales (LeafGreen exclusive), or Kadabra |
 | 5 Koga | Poison | Kadabra or Slowbro/Starmie (LeafGreen exclusives). Avoid Ground leads: both Koffing and Weezing have Levitate |
