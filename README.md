@@ -12,7 +12,7 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 
 ## Route ahead
 
-1. **Route 3** (hold **B** to run). Eight trainers (lv9-14). If you want a Nidoking or Nidoqueen line, catch **Nidoran female** (14%, lv6-7) here (Nidoran male is 1% in LeafGreen).
+1. **Route 3** (hold **B** to run). Eight trainers (lv9-14). Catch a **Nidoran female** (14%, lv6-7) here to trade for **MR. NIDO** (Nidoran male) right after Cerulean, instead of grinding for the 1% wild Nidoran male.
 2. **Route 4 Pokemon Center (west of Mt. Moon).** Heal before entering the cave. The salesman inside sells a lv5 **Magikarp** for $500 (evolves into Gyarados at 20).
 3. **Mt. Moon (1F → B1F → B2F).**
    - Catch **Paras** on B1F (100% encounter rate) for a **Cut + Flash** carrier so Bulbasaur keeps its battle moves.
@@ -24,7 +24,8 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
    - Heal first, then clear **Route 24 and Route 25** before Misty for EXP and the **S.S. Ticket** from Bill.
    - **Rival fight** on the Nugget Bridge approach (also closes the optional early Route 22 rival fight): **Pidgeotto 17** (Tackle, Sand-Attack, Gust, Quick Attack), **Abra 16** (Teleport only), **Rattata 15** (Tackle, Tail Whip, Quick Attack), and **Charmander 18** (Metal Claw, Ember, Growl, Scratch).
    - Catch **Abra** (15%, Route 24/25) with Sleep Powder or a turn-1 Poke Ball before it uses Teleport. It evolves into Kadabra at 16 and learns Confusion immediately.
-   - Beat **Misty**, then defeat the **Team Rocket Grunt** (Machop 17, Drowzee 17) behind the burglarized house for **TM28 Dig** to open the way south toward Vermilion.
+   - Beat **Misty**, then defeat the **Team Rocket Grunt** (Machop 17, Drowzee 17) behind the burglarized house for **TM28 Dig** to open the way south to Route 5.
+   - **Nidoking trade (Route 5 Underground Path north entrance):** Trade your Route 3 Nidoran female to **Saige** for **MR. NIDO** (Nidoran male, Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP, holds a Tiny Mushroom). With Misty's Cascade Badge, it obeys up to lv30. Evolve it at lv16 into Nidorino, then use Mt. Moon's **Moon Stone** before lv22 so Nidoking learns **Thrash at 22** (and give it TM28 Dig for Lt. Surge).
 
 ### Locked, come back later
 
@@ -89,6 +90,6 @@ Gym trainers: Swimmer Luis (Horsea 16, Shellder 16) and Picnicker Diana (Goldeen
 ## Decisions made
 
 - **LeafGreen version exclusives to plan around:** Staryu/Starmie, Slowpoke/Slowbro, Vulpix/Ninetales, Bellsprout, Sandshrew, Pinsir, and Magmar. Ekans, Oddish, Growlithe, Psyduck, Shellder, Scyther, and Electabuzz are FireRed-only.
-- **Route 3 Nidoran rate flips in LeafGreen:** Nidoran female is 14% and Nidoran male is 1% (FireRed swaps those odds). Both learn Double Kick at 12, evolve into Nidorina or Nidorino at 16, and then take a Moon Stone (use it before lv22 to keep Body Slam or Thrash).
+- **Nidoking path in LeafGreen:** Wild Nidoran male is 1% on Route 3 (and 5% in Safari Zone later). Catch Nidoran female (14%) on Route 3 and trade it to Saige at the Route 5 Underground Path north entrance for **MR. NIDO** (Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP). Evolve at 16 into Nidorino, then use Mt. Moon's Moon Stone before lv22 for Thrash 22. Only grind the 1% Route 3 wild spawn if you want a custom nickname.
 - **Spearow beats Pidgey for Fly.** Fearow arrives at lv20 with 90 Attack and 100 Speed. Pidgey waits until lv36 for Pidgeot (80 Attack, 91 Speed).
 - **Wait until lv26 to evolve Pikachu** unless you use TM24 Thunderbolt. Raichu learns no moves by leveling up after evolving (the Two Island Move Maniac can still teach Thunderbolt at lv1).
