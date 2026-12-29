@@ -7,7 +7,7 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 ## Progress
 
 - **Badges:** Boulder
-- **Position:** Pewter City east exit (Running Shoes obtained), heading into Route 3
+- **Position:** Route 2 north grass (healed at Pewter Pokemon Center), ready to trigger lv10 bug evolutions and head into Route 3
 - **Next gym:** Misty, Cerulean City, Water
 
 ## Route ahead
@@ -38,12 +38,14 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 
 ## Party
 
-Send current party levels and moves to update this table.
-
-| Slot | Name | Species | Lv | Moves | Holding |
+| Slot | Name | Species | Lv | Moves | Notes |
 |---|---|---|---|---|---|
-| 1 | Bulbasaur | Bulbasaur | confirm | Tackle, Growl, Leech Seed, Vine Whip | — |
-| 2 | Spearow | Spearow | confirm | Peck, Growl (confirm) | — |
+| 1 | Kakuna | Kakuna | 9 | Poison Sting, String Shot, Harden | 972 EXP (28 to Beedrill + Fury Attack) |
+| 2 | Spearow | Spearow | 11 | Peck, Growl, Leer | 1,669 EXP |
+| 3 | Metapod | Metapod | 9 | Tackle, String Shot, Harden | 976 EXP (24 to Butterfree + Confusion) |
+| 4 | Pikachu | Pikachu | 10 | ThunderShock, Growl, Tail Whip, Thunder Wave | 1,154 EXP (177 to Quick Attack over Tail Whip) |
+| 5 | Mankey | Mankey | 10 | Low Kick, Scratch, Leer | 1,308 EXP (23 to Karate Chop in free slot 4) |
+| 6 | Bulbasaur | Bulbasaur | 12 | Vine Whip, Tackle, Leech Seed, Growl | 1,208 EXP |
 
 Boxed: none recorded yet.
 
@@ -58,7 +60,7 @@ Misty carries **1 Super Potion**. Starmie has 115 Speed and 100 Special Attack, 
 
 Reward: Cascade Badge (unlocks Cut in the field; traded Pokemon obey up to lv30), TM03 Water Pulse, $2,100.
 
-**Ivysaur leads.** Evolve Bulbasaur at lv16 and bring it to **lv20-22** (Razor Leaf at lv22). Ivysaur resists Water Pulse, and Sleep Powder (lv15) stops Starmie from spamming Recover. Keep Pikachu (if caught) as backup.
+**Ivysaur leads.** Evolve Bulbasaur at lv16 and bring it to **lv20-22** (Razor Leaf at lv22). Ivysaur resists Water Pulse, and Sleep Powder (lv15) stops Starmie from spamming Recover. Pikachu backs it up.
 
 Gym trainers: Swimmer Luis (Horsea 16, Shellder 16) and Picnicker Diana (Goldeen 19).
 
@@ -68,9 +70,14 @@ Gym trainers: Swimmer Luis (Horsea 16, Shellder 16) and Picnicker Diana (Goldeen
 |---|---|
 | Running Shoes | Active (hold B to run) |
 | TM39 Rock Tomb | Hold (good Rock coverage on Mankey, Nidorino/Nidorina, or Sandshrew) |
+| Potion x8 | Bag |
+| Antidote x4 | Bag |
 
 ## Training
 
+- **Immediate triggers (1-2 battles):** Evolve **Kakuna** (28 EXP to Beedrill + Fury Attack) and **Metapod** (24 EXP to Butterfree + Confusion). Give **Mankey** Karate Chop at lv11 (23 EXP, free slot 4). Give **Pikachu** Quick Attack over Tail Whip at lv11 (177 EXP).
+- **Butterfree → Sleep Powder at 15** off Route 3 trainers. Compound Eyes boosts Sleep Powder to 97.5% accuracy (great for catching Route 24 Abra and stopping Misty's Starmie).
+- **Box Beedrill after evolving at 10** once Route 3 Nidoran female arrives. It fills 2 Pokedex entries toward Flash and Exp. Share, while overlapping Poison with Bulbasaur and the planned Nidoking.
 - **Bulbasaur → Sleep Powder at 15, Ivysaur at 16, Razor Leaf at 22.** Priority for Misty.
 - **Spearow → Fearow at 20.** Fast Fly carrier later (90 Attack, 100 Speed).
 - **Keep Cut off Bulbasaur.** Catch Paras in Mt. Moon B1F (100% rate) to carry Cut and Flash.

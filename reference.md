@@ -77,6 +77,8 @@ Next milestone per early candidate:
 | Pokemon | Next key move | At | Evolves |
 |---|---|---|---|
 | Bulbasaur | Vine Whip 10, Sleep Powder 15 | 10 | Ivysaur 16. Evolving shifts Razor Leaf from 20 to **22** |
+| Metapod | Confusion 10 (on evolving), Sleep Powder 15 | 10 | Butterfree 10 (Compound Eyes boosts Sleep Powder to 97.5% accuracy) |
+| Kakuna | Fury Attack 10 (on evolving), Twineedle 20 | 10 | Beedrill 10 |
 | Mankey | Low Kick 6, Karate Chop 11 | 6 | Primeape 28 |
 | Pikachu | Thunder Wave 8, Thunderbolt 26 | 8 | Raichu (Thunder Stone). Wait until **26** for Thunderbolt |
 | Spearow | Fury Attack 13, Aerial Ace 25 | 13 | Fearow 20. Evolving drops Aerial Ace 25 (Fearow learns Pursuit at 26 instead) |
@@ -93,6 +95,10 @@ Full runs (Gen 3 FRLG):
 **Ivysaur**: Tackle 1, Growl 1/4, Leech Seed 1/7, Vine Whip 10, PoisonPowder 15, Sleep Powder 15, **Razor Leaf 22**, Sweet Scent 29, Growth 38, Synthesis 47, SolarBeam 56. **Venusaur at 32.**
 
 **Venusaur**: same up to Sweet Scent 29 (plus Vine Whip at lv1), then Growth 41, Synthesis 53, SolarBeam 65. Base stats: 80 HP, 82 Atk, 83 Def, 100 SpA, 100 SpD, 80 Spe.
+
+**Caterpie / Metapod / Butterfree**: Caterpie (Tackle 1, String Shot 1) → Metapod at 7 (Harden 7) → **Butterfree at 10**: **Confusion 1/10**, PoisonPowder 13, Stun Spore 14, **Sleep Powder 15**, Supersonic 18, Whirlwind 23, Gust 28, Psybeam 34, Safeguard 40, Silver Wind 47. Compound Eyes raises Sleep Powder from 75% to 97.5% accuracy (80 SpA, 70 Spe).
+
+**Weedle / Kakuna / Beedrill**: Weedle (Poison Sting 1, String Shot 1) → Kakuna at 7 (Harden 7) → **Beedrill at 10**: Fury Attack 1/10, Focus Energy 15, **Twineedle 20**, Rage 25, Pursuit 30, Pin Missile 35, Agility 40, Endeavor 45 (80 Atk, 40 Def, 75 Spe).
 
 **Mankey**: Scratch 1, Leer 1, **Low Kick 6**, **Karate Chop 11**, Fury Swipes 16, Focus Energy 21, Seismic Toss 26, Cross Chop 31, Swagger 36, Screech 41, Thrash 46. **Primeape at 28** (Rage 28, Cross Chop 35, Swagger 44, Screech 53, Thrash 62).
 
@@ -117,6 +123,8 @@ Full runs (Gen 3 FRLG):
 | Pokemon | HMs it can learn |
 |---|---|
 | Bulbasaur / Ivysaur / Venusaur | Cut, Strength, Flash, Rock Smash |
+| Butterfree | Flash |
+| Beedrill | Cut, Rock Smash |
 | Mankey / Primeape | Strength, Rock Smash |
 | Pikachu / Raichu | Strength, Flash, Rock Smash |
 | Spearow / Fearow | Fly |
