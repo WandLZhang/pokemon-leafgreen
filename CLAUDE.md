@@ -35,6 +35,7 @@ This public repo tracks a Generation III **Pokemon LeafGreen** playthrough on GB
 
 - **Contract negatives only.** Write `can't`, `don't`, `doesn't`, `isn't`, `aren't`, `didn't`, `won't`. Write `it is`, `that is`, `there is`, `he has`, `you will` in full so `'s` only shows possession.
 - **ASD-STE100 plain prose.** Active voice, present tense, one idea per sentence, short sentences, American spelling, no AI slop, no em dashes in short replies.
+- **Walkthrough replies:** When the user asks for next actions or what to do now, write out the full concrete step-by-step walkthrough from `README.md` directly in chat (including trainer teams, matchup calls, items, and warnings) instead of over-summarizing.
 - **Banned prose patterns:** numeric tilde (`~`), `exact`/`exactly`, `guard`/`guarded`, and backticks around plain prices, dates, or counts.
 
 ## Public repo hooks and hygiene

@@ -18,12 +18,16 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 2. **Cerulean City → Route 24 (Nugget Bridge) → Route 25 (Bill).**
    - Heal at the Cerulean Pokemon Center first, then go north before challenging Misty for EXP and the **S.S. Ticket**.
    - **Rival fight** on the Nugget Bridge approach (closes the optional early Route 22 rival fight): **Pidgeotto 17** (Tackle, Sand-Attack, Gust, Quick Attack), **Abra 16** (Teleport only), **Rattata 15** (Tackle, Tail Whip, Quick Attack), and **Charmander 18** (Metal Claw, Ember, Growl, Scratch).
-   - Beat the 5 Nugget Bridge trainers plus the Rocket Grunt for a **Nugget** ($5,000), then catch **Abra** (15%, Route 24/25) with **Sleep Powder** turn 1 before it Teleports.
-   - Help **Bill** at the east end of Route 25 for the **S.S. Ticket**.
-3. **Gym 2 (Misty) → Cerulean Rocket Grunt → Route 5 Nidoking trade.**
+   - Beat the 5 Nugget Bridge trainers (lv10-18) plus the Rocket Grunt for a **Nugget** ($5,000), and pick up **TM45 Attract** in the northwest grass. Catch **Abra** (15%, Route 24/25) with **Sleep Powder** turn 1 before it Teleports.
+   - Clear Route 25 (9 trainers, **TM43 Secret Power**, hidden Elixir/Ether) and help **Bill** at the east end for the **S.S. Ticket**.
+3. **Gym 2 (Misty) → Cerulean Rocket Grunt → Route 5 → Vermilion City → S.S. Anne.**
    - Beat **Misty** with **Ivysaur** (lv20-22, Sleep Powder + Vine Whip/Razor Leaf) and Pikachu backup.
-   - Defeat the **Team Rocket Grunt** (Machop 17, Drowzee 17) behind the burglarized northeast house for **TM28 Dig** to open the south exit to Route 5.
-   - **Nidoking trade (Route 5 Underground Path north entrance):** Trade a **Nidoran female** to **Saige** for **MR. NIDO** (Nidoran male, Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP, holds a Tiny Mushroom). With Misty's Cascade Badge, it obeys up to lv30. Evolve at lv16 into Nidorino, then use Mt. Moon's **Moon Stone** before lv22 so Nidoking learns **Thrash at 22** (and give it TM28 Dig for Lt. Surge).
+   - Defeat the **Team Rocket Grunt** (Machop 17, Drowzee 17) behind the burglarized northeast house for **TM28 Dig** to open the south exit to Route 5 → Underground Path → Route 6 → Vermilion City.
+   - In Vermilion City, grab the **Vs. Seeker** (Cooltrainer woman in the Pokemon Center) and **Bike Voucher** (Pokemon Fan Club Chairman), then clear the **S.S. Anne** for **HM01 Cut**, **TM31 Brick Break**, and **TM44 Rest**.
+4. **Optimal zero-waste Nidoking loop (right after S.S. Anne, before Lt. Surge):**
+   - Walk through **Diglett's Cave** (east of Vermilion) to **Route 2**. In one single pass, grab **HM05 Flash** (south through the Cut bush to Route 2 East Gate, 10 owned species), **Cut** west into Pewter City for **Old Amber** (Museum back room), and step east into **Route 3** to catch **Nidoran female (14%, lv6-7)**.
+   - Walk back through Diglett's Cave → Route 6 → Underground Path to **Route 5 north entrance** and trade Nidoran female to **Saige** for **MR. NIDO** (Nidoran male, Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP, holds a Tiny Mushroom; obeys up to lv30 with Cascade Badge).
+   - Level MR. NIDO quickly with 1.5x EXP + Vs. Seeker to **lv16** (Nidorino), use Mt. Moon's **Moon Stone before lv22** for **Thrash 22**, teach **TM28 Dig**, and sweep **Lt. Surge**.
 
 ### Locked, come back later
 
