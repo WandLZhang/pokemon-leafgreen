@@ -7,25 +7,23 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 ## Progress
 
 - **Badges:** Boulder
-- **Position:** Route 2 north grass (healed at Pewter Pokemon Center), ready to trigger lv10 bug evolutions and head into Route 3
+- **Position:** Route 4 east (out of Mt. Moon with Helix Fossil), heading into Cerulean City
 - **Next gym:** Misty, Cerulean City, Water
 
 ## Route ahead
 
-1. **Route 3** (hold **B** to run). Eight trainers (lv9-14). Catch a **Nidoran female** (14%, lv6-7) here to trade for **MR. NIDO** (Nidoran male) right after Cerulean, instead of grinding for the 1% wild Nidoran male.
-2. **Route 4 Pokemon Center (west of Mt. Moon).** Heal before entering the cave. The salesman inside sells a lv5 **Magikarp** for $500 (evolves into Gyarados at 20).
-3. **Mt. Moon (1F → B1F → B2F).**
-   - Catch **Paras** on B1F (100% encounter rate) for a **Cut + Flash** carrier so Bulbasaur keeps its battle moves.
-   - Grab **Moon Stone** (1F visible, plus one hidden on B2F), **TM09 Bullet Seed** (1F), **Rare Candy** (1F), **Escape Rope** (1F), **TM46 Thief** (B2F), **Star Piece** (B2F), and hidden Tiny/Big Mushrooms on B1F.
-   - Beat the Team Rocket Grunts (lv11-13) and **Super Nerd Miguel** (Grimer 12, Voltorb 12, Koffing 12) at the back of B2F, then pick **Dome Fossil** (Kabuto) or **Helix Fossil** (Omanyte).
-4. **Route 4 east → Cerulean City** (one-way ledges back west).
-   - **Mega Punch** and **Mega Kick** one-time move tutors stand outside the Mt. Moon exit. **TM05 Roar** and LeafGreen-exclusive **Sandshrew** (25%, lv6-12) sit in the grass to the east.
-5. **Cerulean City → Route 24 (Nugget Bridge) → Route 25 (Bill) → Gym 2 (Misty).**
-   - Heal first, then clear **Route 24 and Route 25** before Misty for EXP and the **S.S. Ticket** from Bill.
-   - **Rival fight** on the Nugget Bridge approach (also closes the optional early Route 22 rival fight): **Pidgeotto 17** (Tackle, Sand-Attack, Gust, Quick Attack), **Abra 16** (Teleport only), **Rattata 15** (Tackle, Tail Whip, Quick Attack), and **Charmander 18** (Metal Claw, Ember, Growl, Scratch).
-   - Catch **Abra** (15%, Route 24/25) with Sleep Powder or a turn-1 Poke Ball before it uses Teleport. It evolves into Kadabra at 16 and learns Confusion immediately.
-   - Beat **Misty**, then defeat the **Team Rocket Grunt** (Machop 17, Drowzee 17) behind the burglarized house for **TM28 Dig** to open the way south to Route 5.
-   - **Nidoking trade (Route 5 Underground Path north entrance):** Trade your Route 3 Nidoran female to **Saige** for **MR. NIDO** (Nidoran male, Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP, holds a Tiny Mushroom). With Misty's Cascade Badge, it obeys up to lv30. Evolve it at lv16 into Nidorino, then use Mt. Moon's **Moon Stone** before lv22 so Nidoking learns **Thrash at 22** (and give it TM28 Dig for Lt. Surge).
+1. **Route 4 east → Cerulean City** (one-way ledges back west).
+   - **Two Black Belt move tutors (one-time teaches):** Left teaches **Mega Punch** (80 power, 85 acc, 20 PP), right teaches **Mega Kick** (120 power, 75 acc, 5 PP). Teach **Mega Punch to Mankey over Scratch**, and skip Mega Kick (75% accuracy, 5 PP).
+   - Grab **TM05 Roar** in the grass east of them. LeafGreen-exclusive **Sandshrew** (25%, lv6-12) also spawns there. Stay off the high north strip (Lass Crissy carries lv31 Paras/Parasect).
+2. **Cerulean City → Route 24 (Nugget Bridge) → Route 25 (Bill).**
+   - Heal at the Cerulean Pokemon Center first, then go north before challenging Misty for EXP and the **S.S. Ticket**.
+   - **Rival fight** on the Nugget Bridge approach (closes the optional early Route 22 rival fight): **Pidgeotto 17** (Tackle, Sand-Attack, Gust, Quick Attack), **Abra 16** (Teleport only), **Rattata 15** (Tackle, Tail Whip, Quick Attack), and **Charmander 18** (Metal Claw, Ember, Growl, Scratch).
+   - Beat the 5 Nugget Bridge trainers plus the Rocket Grunt for a **Nugget** ($5,000), then catch **Abra** (15%, Route 24/25) with **Sleep Powder** turn 1 before it Teleports.
+   - Help **Bill** at the east end of Route 25 for the **S.S. Ticket**.
+3. **Gym 2 (Misty) → Cerulean Rocket Grunt → Route 5 Nidoking trade.**
+   - Beat **Misty** with **Ivysaur** (lv20-22, Sleep Powder + Vine Whip/Razor Leaf) and Pikachu backup.
+   - Defeat the **Team Rocket Grunt** (Machop 17, Drowzee 17) behind the burglarized northeast house for **TM28 Dig** to open the south exit to Route 5.
+   - **Nidoking trade (Route 5 Underground Path north entrance):** Trade a **Nidoran female** to **Saige** for **MR. NIDO** (Nidoran male, Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP, holds a Tiny Mushroom). With Misty's Cascade Badge, it obeys up to lv30. Evolve at lv16 into Nidorino, then use Mt. Moon's **Moon Stone** before lv22 so Nidoking learns **Thrash at 22** (and give it TM28 Dig for Lt. Surge).
 
 ### Locked, come back later
 
@@ -45,7 +43,7 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 | 3 | Metapod | Metapod | 9 | Tackle, String Shot, Harden | 976 EXP (24 to Butterfree + Confusion) |
 | 4 | Pikachu | Pikachu | 10 | ThunderShock, Growl, Tail Whip, Thunder Wave | 1,154 EXP (177 to Quick Attack over Tail Whip) |
 | 5 | Mankey | Mankey | 10 | Low Kick, Scratch, Leer | 1,308 EXP (23 to Karate Chop in free slot 4) |
-| 6 | Bulbasaur | Bulbasaur | 12 | Vine Whip, Tackle, Leech Seed, Growl | 1,208 EXP |
+| 6 | Bulbasaur | Bulbasaur | 15 | Vine Whip, Tackle, Leech Seed, Sleep Powder | Evolves into Ivysaur at lv16 |
 
 Boxed: none recorded yet.
 
@@ -69,6 +67,7 @@ Gym trainers: Swimmer Luis (Horsea 16, Shellder 16) and Picnicker Diana (Goldeen
 | Item | Goes to |
 |---|---|
 | Running Shoes | Active (hold B to run) |
+| Helix Fossil | Revive into Omanyte later at Cinnabar Lab |
 | TM39 Rock Tomb | Hold (good Rock coverage on Mankey, Nidorino/Nidorina, or Sandshrew) |
 | Potion x8 | Bag |
 | Antidote x4 | Bag |
