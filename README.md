@@ -7,22 +7,36 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 ## Progress
 
 - **Badges:** Boulder, Cascade
-- **Position:** Cerulean City (Misty beaten, Abra caught), heading south to Vermilion City
+- **Position:** Cerulean City / Route 25 (Misty beaten, Abra caught), heading to Bill's Sea Cottage
 - **Next gym:** Lt. Surge, Vermilion City, Electric
 
 ## Route ahead
 
-1. **Cerulean burglarized house → Route 5 → Vermilion City → S.S. Anne.**
-   - Walk through the northeast burglarized house and beat the **Team Rocket Grunt** (Machop 17, Drowzee 17) for **TM28 Dig** to open the south path.
-   - Take Route 5 → Underground Path → Route 6 → **Vermilion City** (switch-train **Abra** on Route 6 trainers toward lv16 Kadabra).
-   - In Vermilion City, grab the **Vs. Seeker** (Cooltrainer woman in the Pokemon Center) and **Bike Voucher** (Pokemon Fan Club Chairman).
-   - Clear **S.S. Anne** for **HM01 Cut** (Captain), **TM31 Brick Break**, and **TM44 Rest**. Teach Cut to **Paras** so Ivysaur keeps its moves.
-2. **Diglett's Cave + zero-waste Nidoking loop (right after S.S. Anne, before Lt. Surge).**
-   - Enter **Diglett's Cave** (east of Vermilion). Wild **Diglett** spawns at **lv15-22 (95%)** and **Dugtrio** at **lv29-31 (5%)**, giving an instant zero-grind answer to Surge if needed.
-   - Walk through Diglett's Cave to **Route 2**. In one pass, Cut south to the Route 2 East Gate for **HM05 Flash** (10 owned species), Cut west into **Pewter City** for **Old Amber** (Museum back room), and walk east into **Route 3** to catch **Nidoran female (14%, lv6-7)**.
+1. **Set your active 6 at the Cerulean PC (before Route 25).**
+   - **Take:** **Ivysaur**, **Pikachu**, **Mankey**, **Spearow**, **Abra** (lead to switch-train to lv16 Kadabra first; only 1,975 EXP from lv10), and **Paras** (keep unleveled for HM01 Cut and HM05 Flash).
+   - **Box for now:** **Sandshrew**, **Geodude**, **Beedrill**, and **Magikarp lv5** (keep Magikarp out of Surge's Electric gym; bring it out after Abra hits lv16 or once Exp. Share arrives).
+2. **Route 25 → Bill's Sea Cottage.**
+   - Clear the nine trainers (switch-train **Abra** toward lv16 Kadabra, where it learns Confusion immediately).
+   - Grab **TM43 Secret Power** (plus hidden Elixir and Ether), then help **Bill** at the east end for the **S.S. Ticket**.
+3. **Cerulean northeast burglarized house → Route 5 → Route 6 → Vermilion City.**
+   - Walk through the northeast house (now open after visiting Bill) and beat the **Team Rocket Grunt** (Machop 17, Drowzee 17) for **TM28 Dig** to open the path south.
+   - Take Route 5 → Underground Path → Route 6 (switch-train Abra on Route 6 trainers) → **Vermilion City**.
+   - In Vermilion City, grab the **Vs. Seeker** (Cooltrainer woman in the Pokemon Center) and the **Bike Voucher** (Pokemon Fan Club Chairman).
+4. **S.S. Anne (clear every room before exiting with HM01 Cut, because the ship sails away).**
+   - Free party heal inside **1F Room 6** (second cabin from the left on 1F).
+   - Grab **TM31 Brick Break** (1F Room 2), **TM44 Rest** (B1F Room 2), **Ether** (B1F Room 3), **Super Potion** (B1F Room 5), and **Stardust** (2F Room 2). Finish getting **Abra to lv16 Kadabra** off the ship trainers.
+   - Heal at 1F Room 6 before walking to the 2F stairs for the **Rival fight**: **Pidgeotto 19** (Pikachu ThunderShock), **Raticate 16** (Mankey Karate Chop), **Kadabra 18** (Mankey Mega Punch or Spearow/Fearow physical hit), and **Charmeleon 20** (Ivysaur Sleep Powder/Leech Seed or Mankey Mega Punch).
+   - Visit the Captain for **HM01 Cut**, exit the ship, and teach **Cut** to **Paras** so Ivysaur keeps its moves.
+5. **Single-pass Nidoking + Bicycle loop (right after S.S. Anne, before Lt. Surge).**
+   - Enter **Diglett's Cave** (east of Vermilion). Wild **Diglett** spawns at **lv15-22 (95%)** and **Dugtrio** at **lv29-31 (5%)** if you want an instant zero-grind Ground backup for Surge.
+   - Exit onto **Route 2**, Cut south to the Route 2 East Gate for **HM05 Flash** (requires 10 owned species; teach to **Paras**), then Cut west into **Pewter City** and grab **Old Amber** behind the Museum Cut bush.
+   - Walk east into **Route 3** and catch **Nidoran female (14%, lv6-7)**.
    - Walk back through Diglett's Cave → Route 6 → Underground Path to the **Route 5 north entrance**, and trade Nidoran female to **Saige** for **MR. NIDO** (Nidoran male, Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP, holds a Tiny Mushroom; obeys up to lv30 with Cascade Badge).
-   - Train MR. NIDO with 1.5x EXP and Vs. Seeker to **lv16** (Nidorino), use Mt. Moon's **Moon Stone before lv22** for **Thrash at 22**, and teach **TM28 Dig**.
-3. **Gym 3: Lt. Surge, Vermilion City.** Cut the bush outside the gym, solve the trash-can switch puzzle (second switch sits directly adjacent to the first), and sweep Surge with Nidoking (TM28 Dig) or a Diglett's Cave Diglett/Dugtrio.
+   - Step north into **Cerulean City's Bike Shop** while you are right there to trade your **Bike Voucher** for the free **Bicycle** (register it to SELECT).
+6. **Train MR. NIDO → Nidoking, then sweep Gym 3 (Lt. Surge).**
+   - Train **MR. NIDO** with 1.5x EXP and **Vs. Seeker** to **lv16** (evolves into Nidorino), use Mt. Moon's **Moon Stone before lv22** so Nidoking learns **Thrash at 22**, and teach **TM28 Dig**.
+   - Cut the bush outside **Vermilion Gym**, solve the trash-can switch puzzle (second switch sits directly adjacent to the first), and sweep Surge with **Nidoking (Dig)** or a Diglett's Cave Diglett/Dugtrio (Ivysaur resists Electric as backup).
+   - After Surge, if you still want **Gyarados**, switch-train **Magikarp lv5** (9,844 EXP to lv20) once Surge's Electric gym is behind you.
 
 ### Locked, come back later
 
