@@ -6,65 +6,58 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 
 ## Progress
 
-- **Badges:** Boulder
-- **Position:** Route 4 east (out of Mt. Moon with Helix Fossil), heading into Cerulean City
-- **Next gym:** Misty, Cerulean City, Water
+- **Badges:** Boulder, Cascade
+- **Position:** Cerulean City (Misty beaten, Abra caught), heading south to Vermilion City
+- **Next gym:** Lt. Surge, Vermilion City, Electric
 
 ## Route ahead
 
-1. **Route 4 east → Cerulean City** (one-way ledges back west).
-   - **Two Black Belt move tutors (one-time teaches):** Left teaches **Mega Punch** (80 power, 85 acc, 20 PP), right teaches **Mega Kick** (120 power, 75 acc, 5 PP). Teach **Mega Punch to Mankey over Scratch**, and skip Mega Kick (75% accuracy, 5 PP).
-   - Grab **TM05 Roar** in the grass east of them. LeafGreen-exclusive **Sandshrew** (25%, lv6-12) also spawns there. Stay off the high north strip (Lass Crissy carries lv31 Paras/Parasect).
-2. **Cerulean City → Route 24 (Nugget Bridge) → Route 25 (Bill).**
-   - Heal at the Cerulean Pokemon Center first, then go north before challenging Misty for EXP and the **S.S. Ticket**.
-   - **Rival fight** on the Nugget Bridge approach (closes the optional early Route 22 rival fight): **Pidgeotto 17** (Tackle, Sand-Attack, Gust, Quick Attack), **Abra 16** (Teleport only), **Rattata 15** (Tackle, Tail Whip, Quick Attack), and **Charmander 18** (Metal Claw, Ember, Growl, Scratch).
-   - Beat the 5 Nugget Bridge trainers (lv10-18) plus the Rocket Grunt for a **Nugget** ($5,000), and pick up **TM45 Attract** in the northwest grass. Catch **Abra** (15%, Route 24/25) with **Sleep Powder** turn 1 before it Teleports.
-   - Clear Route 25 (9 trainers, **TM43 Secret Power**, hidden Elixir/Ether) and help **Bill** at the east end for the **S.S. Ticket**.
-3. **Gym 2 (Misty) → Cerulean Rocket Grunt → Route 5 → Vermilion City → S.S. Anne.**
-   - Beat **Misty** with **Ivysaur** (lv20-22, Sleep Powder + Vine Whip/Razor Leaf) and Pikachu backup.
-   - Defeat the **Team Rocket Grunt** (Machop 17, Drowzee 17) behind the burglarized northeast house for **TM28 Dig** to open the south exit to Route 5 → Underground Path → Route 6 → Vermilion City.
-   - In Vermilion City, grab the **Vs. Seeker** (Cooltrainer woman in the Pokemon Center) and **Bike Voucher** (Pokemon Fan Club Chairman), then clear the **S.S. Anne** for **HM01 Cut**, **TM31 Brick Break**, and **TM44 Rest**.
-4. **Optimal zero-waste Nidoking loop (right after S.S. Anne, before Lt. Surge):**
-   - Walk through **Diglett's Cave** (east of Vermilion) to **Route 2**. In one single pass, grab **HM05 Flash** (south through the Cut bush to Route 2 East Gate, 10 owned species), **Cut** west into Pewter City for **Old Amber** (Museum back room), and step east into **Route 3** to catch **Nidoran female (14%, lv6-7)**.
-   - Walk back through Diglett's Cave → Route 6 → Underground Path to **Route 5 north entrance** and trade Nidoran female to **Saige** for **MR. NIDO** (Nidoran male, Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP, holds a Tiny Mushroom; obeys up to lv30 with Cascade Badge).
-   - Level MR. NIDO quickly with 1.5x EXP + Vs. Seeker to **lv16** (Nidorino), use Mt. Moon's **Moon Stone before lv22** for **Thrash 22**, teach **TM28 Dig**, and sweep **Lt. Surge**.
+1. **Cerulean burglarized house → Route 5 → Vermilion City → S.S. Anne.**
+   - Walk through the northeast burglarized house and beat the **Team Rocket Grunt** (Machop 17, Drowzee 17) for **TM28 Dig** to open the south path.
+   - Take Route 5 → Underground Path → Route 6 → **Vermilion City** (switch-train **Abra** on Route 6 trainers toward lv16 Kadabra).
+   - In Vermilion City, grab the **Vs. Seeker** (Cooltrainer woman in the Pokemon Center) and **Bike Voucher** (Pokemon Fan Club Chairman).
+   - Clear **S.S. Anne** for **HM01 Cut** (Captain), **TM31 Brick Break**, and **TM44 Rest**. Teach Cut to **Paras** so Ivysaur keeps its moves.
+2. **Diglett's Cave + zero-waste Nidoking loop (right after S.S. Anne, before Lt. Surge).**
+   - Enter **Diglett's Cave** (east of Vermilion). Wild **Diglett** spawns at **lv15-22 (95%)** and **Dugtrio** at **lv29-31 (5%)**, giving an instant zero-grind answer to Surge if needed.
+   - Walk through Diglett's Cave to **Route 2**. In one pass, Cut south to the Route 2 East Gate for **HM05 Flash** (10 owned species), Cut west into **Pewter City** for **Old Amber** (Museum back room), and walk east into **Route 3** to catch **Nidoran female (14%, lv6-7)**.
+   - Walk back through Diglett's Cave → Route 6 → Underground Path to the **Route 5 north entrance**, and trade Nidoran female to **Saige** for **MR. NIDO** (Nidoran male, Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP, holds a Tiny Mushroom; obeys up to lv30 with Cascade Badge).
+   - Train MR. NIDO with 1.5x EXP and Vs. Seeker to **lv16** (Nidorino), use Mt. Moon's **Moon Stone before lv22** for **Thrash at 22**, and teach **TM28 Dig**.
+3. **Gym 3: Lt. Surge, Vermilion City.** Cut the bush outside the gym, solve the trash-can switch puzzle (second switch sits directly adjacent to the first), and sweep Surge with Nidoking (TM28 Dig) or a Diglett's Cave Diglett/Dugtrio.
 
 ### Locked, come back later
 
 | Blocked | Needs | Unlocks at |
 |---|---|---|
-| Viridian City bush Potion and Dream Eater tutor | Cut in the field | Gym 2, Cascade Badge + HM01 from S.S. Anne |
-| Pewter Museum back room (Old Amber) | Cut in the field | Gym 2, Cascade Badge + HM01 |
+| Viridian City bush Potion and Dream Eater tutor | Cut in the field | HM01 from S.S. Anne (Cascade Badge already obtained) |
+| Pewter Museum back room (Old Amber) | Cut in the field | HM01 from S.S. Anne (grab on Diglett's Cave loop) |
+| Route 4 Lass Crissy (2x Paras 31, Parasect 31) | Surf in the field | Gym 5, Soul Badge + HM03 from Safari Zone (Surf south from Route 24 past Cerulean Cave) |
 | Cerulean Bike Shop | Bike Voucher | Pokemon Fan Club Chairman in Vermilion City |
 | Cross-gen evolutions (Crobat, Blissey, Steelix) | National Pokedex | Hall of Fame + 60 Kanto species owned + One Island visit |
 
 ## Party
 
-| Slot | Name | Species | Lv | Moves | Notes |
-|---|---|---|---|---|---|
-| 1 | Kakuna | Kakuna | 9 | Poison Sting, String Shot, Harden | 972 EXP (28 to Beedrill + Fury Attack) |
-| 2 | Spearow | Spearow | 11 | Peck, Growl, Leer | 1,669 EXP |
-| 3 | Metapod | Metapod | 9 | Tackle, String Shot, Harden | 976 EXP (24 to Butterfree + Confusion) |
-| 4 | Pikachu | Pikachu | 10 | ThunderShock, Growl, Tail Whip, Thunder Wave | 1,154 EXP (177 to Quick Attack over Tail Whip) |
-| 5 | Mankey | Mankey | 10 | Low Kick, Scratch, Leer | 1,308 EXP (23 to Karate Chop in free slot 4) |
-| 6 | Bulbasaur | Bulbasaur | 15 | Vine Whip, Tackle, Leech Seed, Sleep Powder | Evolves into Ivysaur at lv16 |
+Core squad plus recent catches (confirm current levels and active 6 after S.S. Anne):
 
-Boxed: none recorded yet.
+- **Core leveled:** Ivysaur (Sleep Powder, Vine Whip/Razor Leaf), Pikachu (lv15+, ThunderShock, Quick Attack, Thunder Wave, Double Team), Mankey (Mega Punch, Karate Chop), Spearow.
+- **Training priority:** **Abra** (switch-train to lv16 Kadabra first: only 1,975 EXP from lv10 to lv16), then **MR. NIDO → Nidoking** (after Diglett's Cave loop).
+- **HM utility:** **Paras** (keep unleveled for Cut + Flash).
+- **Boxed / lower priority:** **Sandshrew**, **Geodude**, **Beedrill** (Diglett's Cave gives instant lv15-31 Ground for Surge, and Nidoking fills the permanent Ground slot); **Magikarp lv5** (needs 9,844 EXP to lv20 Gyarados; strong physical Intimidate attacker, weak Special Water in Gen 3; train after Abra or wait for Exp. Share, and keep it out of Surge's gym).
 
-## Gym 2: Misty, Cerulean City
+## Gym 3: Lt. Surge, Vermilion City
 
-Misty carries **1 Super Potion**. Starmie has 115 Speed and 100 Special Attack, and Water Pulse has a 20% confusion chance.
+Surge carries **1 Super Potion** and **1 Full Heal**. Zero coverage moves hit Ground super-effectively: against Ground types, Surge only has Tackle, Quick Attack, and SonicBoom (fixed 20 HP).
 
-| Pokemon | Lv | Moves | Grass |
+| Pokemon | Lv | Moves | Ground |
 |---|---|---|---|
-| Staryu (Water) | 18 | Tackle, Harden, Recover, Water Pulse | **2x** |
-| Starmie (Water/Psychic) | 21 | Swift, Recover, Rapid Spin, Water Pulse | **2x** |
+| Voltorb (Electric) | 21 | SonicBoom, Tackle, Screech, Shock Wave | **2x** |
+| Pikachu (Electric) | 18 | Quick Attack, Thunder Wave, Double Team, Shock Wave | **2x** |
+| Raichu (Electric) | 24 | Quick Attack, Thunder Wave, Double Team, Shock Wave | **2x** |
 
-Reward: Cascade Badge (unlocks Cut in the field; traded Pokemon obey up to lv30), TM03 Water Pulse, $2,100.
+Reward: Thunder Badge (unlocks Fly in the field), TM34 Shock Wave, $2,400.
 
-**Ivysaur leads.** Evolve Bulbasaur at lv16 and bring it to **lv20-22** (Razor Leaf at lv22). Ivysaur resists Water Pulse, and Sleep Powder (lv15) stops Starmie from spamming Recover. Pikachu backs it up.
+**Nidoking (TM28 Dig) or a fresh Diglett's Cave Diglett/Dugtrio sweeps solo.** Watch Voltorb's SonicBoom (always 20 HP) and Raichu's Double Team. Ivysaur resists Electric as backup.
 
-Gym trainers: Swimmer Luis (Horsea 16, Shellder 16) and Picnicker Diana (Goldeen 19).
+Gym trainers: Sailor Dwayne (Pikachu 21, Pikachu 21), Engineer Baily (Voltorb 21, Magnemite 21), Gentleman Tucker (Pikachu 23).
 
 ## Items on hand
 
@@ -72,25 +65,25 @@ Gym trainers: Swimmer Luis (Horsea 16, Shellder 16) and Picnicker Diana (Goldeen
 |---|---|
 | Running Shoes | Active (hold B to run) |
 | Helix Fossil | Revive into Omanyte later at Cinnabar Lab |
-| TM39 Rock Tomb | Hold (good Rock coverage on Mankey, Nidorino/Nidorina, or Sandshrew) |
-| Potion x8 | Bag |
-| Antidote x4 | Bag |
+| S.S. Ticket | Board S.S. Anne at Vermilion harbor |
+| TM03 Water Pulse | Hold (good Special Water move for Lapras/Starmie/Nidoking before Surf) |
+| TM39 Rock Tomb | Hold (good Rock coverage on Mankey or Nidoking) |
+| Potion x8, Antidote x4 | Bag (restock Super Potions as needed) |
 
 ## Training
 
-- **Immediate triggers (1-2 battles):** Evolve **Kakuna** (28 EXP to Beedrill + Fury Attack) and **Metapod** (24 EXP to Butterfree + Confusion). Give **Mankey** Karate Chop at lv11 (23 EXP, free slot 4). Give **Pikachu** Quick Attack over Tail Whip at lv11 (177 EXP).
-- **Butterfree → Sleep Powder at 15** off Route 3 trainers. Compound Eyes boosts Sleep Powder to 97.5% accuracy (great for catching Route 24 Abra and stopping Misty's Starmie).
-- **Box Beedrill after evolving at 10** once Route 3 Nidoran female arrives. It fills 2 Pokedex entries toward Flash and Exp. Share, while overlapping Poison with Bulbasaur and the planned Nidoking.
-- **Bulbasaur → Sleep Powder at 15, Ivysaur at 16, Razor Leaf at 22.** Priority for Misty.
-- **Spearow → Fearow at 20.** Fast Fly carrier later (90 Attack, 100 Speed).
-- **Keep Cut off Bulbasaur.** Catch Paras in Mt. Moon B1F (100% rate) to carry Cut and Flash.
+- **Abra → Kadabra at 16 first** (only 1,975 EXP from lv10; learns Confusion immediately, Psybeam 21).
+- **Skip grinding sub-lv10 Sandshrew or Geodude for Surge.** Diglett's Cave next to Vermilion spawns lv15-22 Diglett (95%) and lv29-31 Dugtrio (5%) ready out of the box, and Nidoking takes the permanent Ground slot.
+- **Magikarp lv5 → Gyarados at 20** takes 9,844 EXP (Slow group). Keep it out of Surge's Electric gym; train it after Abra if you want an Intimidate physical attacker (note Water and Dark are Special off 60 Sp. Atk in Gen 3, so Lapras or Starmie hits harder with Surf).
+- **Ivysaur → Razor Leaf at 22, Venusaur at 32.**
+- **Spearow → Fearow at 20.** Fast Fly carrier once Surge's badge unlocks Fly.
+- **Keep Cut off Ivysaur.** Teach HM01 Cut (and HM05 Flash) to **Paras**.
 
 ## Gym answers
 
 | Gym | Type | Answer |
 |---|---|---|
-| 2 Misty | Water | Ivysaur (Sleep Powder, Vine Whip / Razor Leaf); Pikachu backup |
-| 3 Lt. Surge | Electric | Diglett or Dugtrio (Diglett's Cave), or Nidoqueen/Nidoking; Ivysaur resists Electric |
+| 3 Lt. Surge | Electric | Nidoking (TM28 Dig) or fresh Diglett's Cave Diglett/Dugtrio; Ivysaur resists Electric |
 | 4 Erika | Grass | Fearow, Vulpix/Ninetales (LeafGreen exclusive), or Kadabra |
 | 5 Koga | Poison | Kadabra or Slowbro/Starmie (LeafGreen exclusives). Avoid Ground leads: both Koffing and Weezing have Levitate |
 | 6 Sabrina | Psychic | Snorlax (Body Slam, Shadow Ball) or physical Fearow/Gyarados |
