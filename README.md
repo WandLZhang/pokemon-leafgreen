@@ -7,34 +7,39 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 ## Progress
 
 - **Badges:** Boulder, Cascade
-- **Position:** Cerulean City / Route 25 (Misty beaten, Abra caught), heading to Bill's Sea Cottage
+- **Position:** Cerulean City / Route 25 (Misty beaten, Kadabra evolved, Mankey lv16), heading to Bill's Sea Cottage
 - **Next gym:** Lt. Surge, Vermilion City, Electric
 
 ## Route ahead
 
-1. **Set your active 6 at the Cerulean PC (before Route 25).**
-   - **Take:** **Ivysaur**, **Pikachu**, **Mankey**, **Spearow**, **Abra** (lead to switch-train to lv16 Kadabra first; only 1,975 EXP from lv10), and **Paras** (keep unleveled for HM01 Cut and HM05 Flash).
-   - **Box for now:** **Sandshrew**, **Geodude**, **Beedrill**, and **Magikarp lv5** (keep Magikarp out of Surge's Electric gym; bring it out after Abra hits lv16 or once Exp. Share arrives).
-2. **Route 25 → Bill's Sea Cottage.**
-   - Clear the nine trainers (switch-train **Abra** toward lv16 Kadabra, where it learns Confusion immediately).
-   - Grab **TM43 Secret Power** (plus hidden Elixir and Ether), then help **Bill** at the east end for the **S.S. Ticket**.
-3. **Cerulean northeast burglarized house → Route 5 → Route 6 → Vermilion City.**
-   - Walk through the northeast house (now open after visiting Bill) and beat the **Team Rocket Grunt** (Machop 17, Drowzee 17) for **TM28 Dig** to open the path south.
-   - Take Route 5 → Underground Path → Route 6 (switch-train Abra on Route 6 trainers) → **Vermilion City**.
+**Recommended party order for EXP (Route 25 through S.S. Anne):**
+1. **Kadabra** (lv16 → **lv21 Psybeam**; leads Route 25 and Rocket Grunt)
+2. **Spearow** (→ **lv20 Fearow**; leads Bugs and finishes to lv20 on Route 6 / S.S. Anne)
+3. **Pikachu** (→ **lv26 Thunderbolt**; leads Route 6 Flying/Water trainers and S.S. Anne Sailors)
+4. **Mankey** (lv16; leads Normal types and takes **TM31 Brick Break** over Scratch on S.S. Anne)
+5. **Ivysaur** (already high from Misty; sits in back so the others catch up, steps in for Water/Rock/Sleep Powder)
+6. **Paras** (unleveled HM carrier for **Cut** and **Flash**)
+
+1. **Route 25 → Bill's Sea Cottage (Lead: Kadabra).**
+   - Clear the nine trainers: **Kadabra's Confusion** sweeps the Poison, Fighting, and low-SpDef Rock mons (Machop, Geodude, Onix, Nidoran, Ekans, Oddish, Sandshrew). Swap to **Pikachu** for Dan's Slowpoke 17 and Joey's Spearow 15.
+   - Grab **TM43 Secret Power** plus the hidden **Elixir** and **Ether**, then help **Bill** at the east end for the **S.S. Ticket**.
+2. **Cerulean northeast burglarized house → Route 5 → Route 6 → Vermilion City (Lead: Kadabra, then Pikachu/Spearow on Route 6).**
+   - Walk through the northeast house (now open after visiting Bill) and beat the **Team Rocket Grunt** (Machop 17 → Kadabra; Drowzee 17 → Spearow or Mankey Mega Punch) for **TM28 Dig**.
+   - Take Route 5 → Underground Path → **Route 6** (six trainers: put **Pikachu** in slot 1 for 3x Pidgey 16, Squirtle 20, Butterfree 20, and Spearow 16; swap to **Spearow/Kadabra** for Weedle/Caterpie and **Mankey** for Rattata/Raticate/Pikachu) → **Vermilion City**.
    - In Vermilion City, grab the **Vs. Seeker** (Cooltrainer woman in the Pokemon Center) and the **Bike Voucher** (Pokemon Fan Club Chairman).
-4. **S.S. Anne (clear every room before exiting with HM01 Cut, because the ship sails away).**
+3. **S.S. Anne (Lead: Spearow to lv20 Fearow, then Pikachu / Kadabra; clear every room before exiting with Cut).**
    - Free party heal inside **1F Room 6** (second cabin from the left on 1F).
-   - Grab **TM31 Brick Break** (1F Room 2), **TM44 Rest** (B1F Room 2), **Ether** (B1F Room 3), **Super Potion** (B1F Room 5), and **Stardust** (2F Room 2). Finish getting **Abra to lv16 Kadabra** off the ship trainers.
-   - Heal at 1F Room 6 before walking to the 2F stairs for the **Rival fight**: **Pidgeotto 19** (Pikachu ThunderShock), **Raticate 16** (Mankey Karate Chop), **Kadabra 18** (Mankey Mega Punch or Spearow/Fearow physical hit), and **Charmeleon 20** (Ivysaur Sleep Powder/Leech Seed or Mankey Mega Punch).
-   - Visit the Captain for **HM01 Cut**, exit the ship, and teach **Cut** to **Paras** so Ivysaur keeps its moves.
-5. **Single-pass Nidoking + Bicycle loop (right after S.S. Anne, before Lt. Surge).**
+   - Grab **TM31 Brick Break** (1F Room 2; teach to **Mankey over Scratch**), **TM44 Rest** (B1F Room 2), **Ether** (B1F Room 3), **Super Potion** (B1F Room 5), and **Stardust** (2F Room 2).
+   - Heal at 1F Room 6 before walking to the 2F stairs for the **Rival fight**: **Pidgeotto 19** (Pikachu ThunderShock), **Raticate 16** (Mankey Brick Break/Karate Chop), **Kadabra 18** (Mankey Mega Punch or Fearow physical hit), and **Charmeleon 20** (Ivysaur Sleep Powder/Leech Seed or Mankey Mega Punch).
+   - Visit the Captain for **HM01 Cut**, exit the ship (it sails away permanently), and teach **Cut** to **Paras**.
+4. **Single-pass Nidoking + Bicycle loop (right after S.S. Anne, before Lt. Surge).**
    - Enter **Diglett's Cave** (east of Vermilion). Wild **Diglett** spawns at **lv15-22 (95%)** and **Dugtrio** at **lv29-31 (5%)** if you want an instant zero-grind Ground backup for Surge.
    - Exit onto **Route 2**, Cut south to the Route 2 East Gate for **HM05 Flash** (requires 10 owned species; teach to **Paras**), then Cut west into **Pewter City** and grab **Old Amber** behind the Museum Cut bush.
    - Walk east into **Route 3** and catch **Nidoran female (14%, lv6-7)**.
    - Walk back through Diglett's Cave → Route 6 → Underground Path to the **Route 5 north entrance**, and trade Nidoran female to **Saige** for **MR. NIDO** (Nidoran male, Lonely nature, 25 Attack / 22 Speed / 22 Sp. Atk IVs, 1.5x EXP, holds a Tiny Mushroom; obeys up to lv30 with Cascade Badge).
    - Step north into **Cerulean City's Bike Shop** while you are right there to trade your **Bike Voucher** for the free **Bicycle** (register it to SELECT).
-6. **Train MR. NIDO → Nidoking, then sweep Gym 3 (Lt. Surge).**
-   - Train **MR. NIDO** with 1.5x EXP and **Vs. Seeker** to **lv16** (evolves into Nidorino), use Mt. Moon's **Moon Stone before lv22** so Nidoking learns **Thrash at 22**, and teach **TM28 Dig**.
+5. **Train MR. NIDO → Nidoking (put MR. NIDO in slot 1), then sweep Gym 3 (Lt. Surge).**
+   - Put **MR. NIDO** in **slot 1** (switch-train to lv12 Double Kick, then solo with 1.5x EXP and **Vs. Seeker**). Evolve at **lv16** into Nidorino, use Mt. Moon's **Moon Stone before lv22** so Nidoking learns **Thrash at 22**, and teach **TM28 Dig**.
    - Cut the bush outside **Vermilion Gym**, solve the trash-can switch puzzle (second switch sits directly adjacent to the first), and sweep Surge with **Nidoking (Dig)** or a Diglett's Cave Diglett/Dugtrio (Ivysaur resists Electric as backup).
    - After Surge, if you still want **Gyarados**, switch-train **Magikarp lv5** (9,844 EXP to lv20) once Surge's Electric gym is behind you.
 
@@ -52,8 +57,8 @@ Game data: [reference.md](reference.md). Save-state RNG debugging: [rng-debuggin
 
 Core squad plus recent catches (confirm current levels and active 6 after S.S. Anne):
 
-- **Core leveled:** Ivysaur (Sleep Powder, Vine Whip/Razor Leaf), Pikachu (lv15+, ThunderShock, Quick Attack, Thunder Wave, Double Team), Mankey (Mega Punch, Karate Chop), Spearow.
-- **Training priority:** **Abra** (switch-train to lv16 Kadabra first: only 1,975 EXP from lv10 to lv16), then **MR. NIDO → Nidoking** (after Diglett's Cave loop).
+- **Core leveled:** **Kadabra** (lv16+, Confusion; priority to lv21 Psybeam), **Mankey** (lv16, Mega Punch, Karate Chop, Low Kick, Scratch; skipped Fury Swipes), **Spearow** (priority to lv20 Fearow), **Pikachu** (lv15+, ThunderShock, Quick Attack, Thunder Wave, Double Team; priority to lv26 Thunderbolt), **Ivysaur** (Sleep Powder, Vine Whip/Razor Leaf).
+- **Next training priority:** **MR. NIDO → Nidoking** (after Diglett's Cave loop).
 - **HM utility:** **Paras** (keep unleveled for Cut + Flash).
 - **Boxed / lower priority:** **Sandshrew**, **Geodude**, **Beedrill** (Diglett's Cave gives instant lv15-31 Ground for Surge, and Nidoking fills the permanent Ground slot); **Magikarp lv5** (needs 9,844 EXP to lv20 Gyarados; strong physical Intimidate attacker, weak Special Water in Gen 3; train after Abra or wait for Exp. Share, and keep it out of Surge's gym).
 
